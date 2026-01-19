@@ -27,3 +27,4 @@ training_scatter.png
 # IDE
 .vscode/
 .idea/
+train_local_keras3.py
